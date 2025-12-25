@@ -110,6 +110,7 @@ python smart_extract.py
 
 This generates the *_traffic_extracted.csv files inside the data/ folder.
 
+
 ### Generate the visualization
 
 python india-traffic-multi.py
@@ -119,6 +120,25 @@ Outputs:
 - outputs/traffic_multicity_2025.html — interactive (hover, tooltips)
 
 - outputs/traffic_multicity_2025.png — publication-ready static image
+
+## Data availability
+
+The full city-wise datasets are provided as a compressed archive:
+
+- `data_full.zip` — complete extracted traffic data used for the analysis
+
+To keep the repository lightweight, individual CSVs are not tracked directly.
+Small sample CSVs are included in `data/` to illustrate structure and allow
+quick experimentation.
+
+To reproduce the full analysis:
+1. Download and unzip `data_full.zip`
+2. Place the extracted CSVs inside the `data/` directory
+3. Run `india-traffic-multi.py`
+
+Raw data for all cities: https://www.kaggle.com/datasets/bwandowando/tomtom-traffic-data-55-countries-387-cities
+
+
 
 ### 🧭 Why this project exists
 
